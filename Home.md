@@ -1,2 +1,2 @@
 Welcome to the TTY-SPOOFER wiki!
-I will add the docs soon!
+Here you will find all Informations you need
